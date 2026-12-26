@@ -12,7 +12,7 @@
     "description": "-55℃~+150℃@(Tj) 1.0 1uA 200W 28V 31.1V 4.4A 45.4V TVS Unidirectional SOD-123FL ESD and Surge Protection (TVS/ESD) ROHS",
     "keywords": "SMF28A",
     "manufacturer": "GOODWORK",
-    "source": "ctrlLIBRARY, fab_D",
+    "source": "ctrlLIBRARY",
     "supplier_pn": "C2943742"
    },
    "graphics": [
@@ -2308,7 +2308,7 @@
     11410000
    ],
    "fields": {
-    "source": "ctrlLIBRARY, fab_CON"
+    "source": "ctrlLIBRARY"
    },
    "graphics": [
     {
@@ -6059,7 +6059,7 @@
     7000000
    ],
    "fields": {
-    "source": "ctrlLIBRARY, fab_ANT"
+    "source": "ctrlLIBRARY"
    },
    "graphics": [
     {
@@ -13090,7 +13090,7 @@
     14600000
    ],
    "fields": {
-    "source": "ctrlLIBRARY, fab_CON"
+    "source": "ctrlLIBRARY"
    },
    "graphics": [
     {
@@ -17067,7 +17067,7 @@
     "keywords": "quartz ceramic resonator oscillator",
     "manufacturer": "Yajingxin",
     "mpn": "T201625MLBDE2X",
-    "source": "ctrlLIBRARY, fab_X",
+    "source": "ctrlLIBRARY",
     "supplier_pn": "C20885028"
    },
    "graphics": [
@@ -19504,7 +19504,7 @@
      "description": "-55℃~+150℃@(Tj) 1.0 1uA 200W 28V 31.1V 4.4A 45.4V TVS Unidirectional SOD-123FL ESD and Surge Protection (TVS/ESD) ROHS",
      "keywords": "SMF28A",
      "manufacturer": "GOODWORK",
-     "source": "ctrlLIBRARY, fab_D",
+     "source": "ctrlLIBRARY",
      "supplier_pn": "C2943742"
     },
     "footprint": "SOD-123FL",
@@ -19517,7 +19517,7 @@
       "description": "-55℃~+150℃@(Tj) 1.0 1uA 200W 28V 31.1V 4.4A 45.4V TVS Unidirectional SOD-123FL ESD and Surge Protection (TVS/ESD) ROHS",
       "keywords": "SMF28A",
       "manufacturer": "GOODWORK",
-      "source": "ctrlLIBRARY, fab_D",
+      "source": "ctrlLIBRARY",
       "supplier_pn": "C2943742"
      },
      "footprint": "SOD-123FL",
@@ -27551,7 +27551,7 @@
      "keywords": "quartz ceramic resonator oscillator",
      "manufacturer": "Yajingxin",
      "mpn": "T201625MLBDE2X",
-     "source": "ctrlLIBRARY, fab_X",
+     "source": "ctrlLIBRARY",
      "supplier_pn": "C20885028"
     },
     "footprint": "Crystal_SMD_2016-4Pin_2.0x1.6mm",
@@ -27564,7 +27564,7 @@
       "description": "-40℃~+85℃ 12pF 25MHz Crystal ±10ppm ±20ppm SMD3225-4P Crystals ROHS",
       "keywords": "quartz ceramic resonator oscillator",
       "manufacturer": "YXC Crystal Oscillators ",
-      "source": "ctrlLIBRARY, fab_X",
+      "source": "ctrlLIBRARY",
       "supplier_pn": "C9006 "
      },
      "footprint": "Crystal_SMD_3225-4Pin_3.2x2.5mm",

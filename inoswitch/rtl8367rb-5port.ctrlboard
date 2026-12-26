@@ -18,7 +18,7 @@
     "license": "GPL-3.0 (drawn by ctrlEDA from the datasheet)",
     "manufacturer": "Realtek Semiconductor",
     "mpn": "RTL8367RB-CG",
-    "source": "ctrlLIBRARY, fab_ETH_SW"
+    "source": "ctrlLIBRARY"
    },
    "graphics": [
     {
@@ -2358,7 +2358,7 @@
     "description": "RJ45 Connector with integrated transformer / common mode choke 1000MB",
     "manufacturer": "Wurth Elektronik",
     "mpn": "7499110124",
-    "source": "ctrlLIBRARY, fab_CON"
+    "source": "ctrlLIBRARY"
    },
    "graphics": [
     {
@@ -3802,7 +3802,7 @@
     "description": "RJ45 Connector with integrated transformer / common mode choke 1000MB",
     "manufacturer": "Wurth Elektronik",
     "mpn": "7499110124",
-    "source": "ctrlLIBRARY, fab_CON"
+    "source": "ctrlLIBRARY"
    },
    "graphics": [
     {
@@ -5246,7 +5246,7 @@
     "description": "RJ45 Connector with integrated transformer / common mode choke 1000MB",
     "manufacturer": "Wurth Elektronik",
     "mpn": "7499110124",
-    "source": "ctrlLIBRARY, fab_CON"
+    "source": "ctrlLIBRARY"
    },
    "graphics": [
     {
@@ -6690,7 +6690,7 @@
     "description": "RJ45 Connector with integrated transformer / common mode choke 1000MB",
     "manufacturer": "Wurth Elektronik",
     "mpn": "7499110124",
-    "source": "ctrlLIBRARY, fab_CON"
+    "source": "ctrlLIBRARY"
    },
    "graphics": [
     {
@@ -8134,7 +8134,7 @@
     "description": "RJ45 Connector with integrated transformer / common mode choke 1000MB",
     "manufacturer": "Wurth Elektronik",
     "mpn": "7499110124",
-    "source": "ctrlLIBRARY, fab_CON"
+    "source": "ctrlLIBRARY"
    },
    "graphics": [
     {
@@ -10900,7 +10900,7 @@
     "description": "-40℃~+85℃ 12pF 25MHz Crystal ±10ppm ±20ppm SMD3225-4P Crystals ROHS",
     "keywords": "quartz ceramic resonator oscillator",
     "manufacturer": "YXC Crystal Oscillators ",
-    "source": "ctrlLIBRARY, fab_X",
+    "source": "ctrlLIBRARY",
     "supplier_pn": "C9006 "
    },
    "graphics": [
@@ -12112,7 +12112,7 @@
     "keywords": "THT",
     "manufacturer": "Wurth Elektronik",
     "mpn": "61900811121",
-    "source": "ctrlLIBRARY, fab_CON"
+    "source": "ctrlLIBRARY"
    },
    "graphics": [
     {
@@ -13464,7 +13464,7 @@
     "description": "-40℃~+85℃@(TA) 1 1MHz 2.7V~5.5V 3A 55uA 600mV~5.5V Adjustable Buck Buck Built-In Yes DFN2020-8-EP DC-DC Converters ROHS",
     "manufacturer": "Diodes Incorporated",
     "mpn": "AP3441SHE-7B",
-    "source": "ctrlLIBRARY, fab_U",
+    "source": "ctrlLIBRARY",
     "supplier_pn": "C2070918"
    },
    "graphics": [
@@ -14815,7 +14815,7 @@
     "description": "2.5A 32mΩ 60Ω@100MHz ±25% 0402 Ferrite Beads ROHS",
     "keywords": "BLM15PX600SN1D",
     "manufacturer": "Murata",
-    "source": "ctrlLIBRARY, fab_L",
+    "source": "ctrlLIBRARY",
     "supplier_pn": "C160976"
    },
    "graphics": [
@@ -14980,7 +14980,7 @@
     "description": "2.5A 32mΩ 60Ω@100MHz ±25% 0402 Ferrite Beads ROHS",
     "keywords": "BLM15PX600SN1D",
     "manufacturer": "Murata",
-    "source": "ctrlLIBRARY, fab_L",
+    "source": "ctrlLIBRARY",
     "supplier_pn": "C160976"
    },
    "graphics": [
@@ -15145,7 +15145,7 @@
     "description": "2.5A 32mΩ 60Ω@100MHz ±25% 0402 Ferrite Beads ROHS",
     "keywords": "BLM15PX600SN1D",
     "manufacturer": "Murata",
-    "source": "ctrlLIBRARY, fab_L",
+    "source": "ctrlLIBRARY",
     "supplier_pn": "C160976"
    },
    "graphics": [
@@ -23834,7 +23834,7 @@
      "license": "GPL-3.0 (drawn by ctrlEDA from the datasheet)",
      "manufacturer": "Realtek Semiconductor",
      "mpn": "RTL8367RB-CG",
-     "source": "ctrlLIBRARY, fab_ETH_SW"
+     "source": "ctrlLIBRARY"
     },
     "footprint": "LQFP-128-1EP_14x14mm_P0.4mm_EP5.5x5.5mm",
     "reference": "U1",
@@ -23852,7 +23852,7 @@
       "license": "GPL-3.0 (drawn by ctrlEDA from the datasheet)",
       "manufacturer": "Realtek Semiconductor",
       "mpn": "RTL8367RB-CG",
-      "source": "ctrlLIBRARY, fab_ETH_SW"
+      "source": "ctrlLIBRARY"
      },
      "footprint": "LQFP-128-1EP_14x14mm_P0.4mm_EP5.5x5.5mm",
      "graphics": [
@@ -23998,7 +23998,7 @@
      "license": "GPL-3.0 (drawn by ctrlEDA from the datasheet)",
      "manufacturer": "Realtek Semiconductor",
      "mpn": "RTL8367RB-CG",
-     "source": "ctrlLIBRARY, fab_ETH_SW"
+     "source": "ctrlLIBRARY"
     },
     "footprint": "LQFP-128-1EP_14x14mm_P0.4mm_EP5.5x5.5mm",
     "reference": "U1",
@@ -24016,7 +24016,7 @@
       "license": "GPL-3.0 (drawn by ctrlEDA from the datasheet)",
       "manufacturer": "Realtek Semiconductor",
       "mpn": "RTL8367RB-CG",
-      "source": "ctrlLIBRARY, fab_ETH_SW"
+      "source": "ctrlLIBRARY"
      },
      "footprint": "LQFP-128-1EP_14x14mm_P0.4mm_EP5.5x5.5mm",
      "graphics": [
@@ -24163,7 +24163,7 @@
      "license": "GPL-3.0 (drawn by ctrlEDA from the datasheet)",
      "manufacturer": "Realtek Semiconductor",
      "mpn": "RTL8367RB-CG",
-     "source": "ctrlLIBRARY, fab_ETH_SW"
+     "source": "ctrlLIBRARY"
     },
     "footprint": "LQFP-128-1EP_14x14mm_P0.4mm_EP5.5x5.5mm",
     "reference": "U1",
@@ -24181,7 +24181,7 @@
       "license": "GPL-3.0 (drawn by ctrlEDA from the datasheet)",
       "manufacturer": "Realtek Semiconductor",
       "mpn": "RTL8367RB-CG",
-      "source": "ctrlLIBRARY, fab_ETH_SW"
+      "source": "ctrlLIBRARY"
      },
      "footprint": "LQFP-128-1EP_14x14mm_P0.4mm_EP5.5x5.5mm",
      "graphics": [
@@ -24328,7 +24328,7 @@
      "license": "GPL-3.0 (drawn by ctrlEDA from the datasheet)",
      "manufacturer": "Realtek Semiconductor",
      "mpn": "RTL8367RB-CG",
-     "source": "ctrlLIBRARY, fab_ETH_SW"
+     "source": "ctrlLIBRARY"
     },
     "footprint": "LQFP-128-1EP_14x14mm_P0.4mm_EP5.5x5.5mm",
     "reference": "U1",
@@ -24346,7 +24346,7 @@
       "license": "GPL-3.0 (drawn by ctrlEDA from the datasheet)",
       "manufacturer": "Realtek Semiconductor",
       "mpn": "RTL8367RB-CG",
-      "source": "ctrlLIBRARY, fab_ETH_SW"
+      "source": "ctrlLIBRARY"
      },
      "footprint": "LQFP-128-1EP_14x14mm_P0.4mm_EP5.5x5.5mm",
      "graphics": [
@@ -24493,7 +24493,7 @@
      "license": "GPL-3.0 (drawn by ctrlEDA from the datasheet)",
      "manufacturer": "Realtek Semiconductor",
      "mpn": "RTL8367RB-CG",
-     "source": "ctrlLIBRARY, fab_ETH_SW"
+     "source": "ctrlLIBRARY"
     },
     "footprint": "LQFP-128-1EP_14x14mm_P0.4mm_EP5.5x5.5mm",
     "reference": "U1",
@@ -24511,7 +24511,7 @@
       "license": "GPL-3.0 (drawn by ctrlEDA from the datasheet)",
       "manufacturer": "Realtek Semiconductor",
       "mpn": "RTL8367RB-CG",
-      "source": "ctrlLIBRARY, fab_ETH_SW"
+      "source": "ctrlLIBRARY"
      },
      "footprint": "LQFP-128-1EP_14x14mm_P0.4mm_EP5.5x5.5mm",
      "graphics": [
@@ -24658,7 +24658,7 @@
      "license": "GPL-3.0 (drawn by ctrlEDA from the datasheet)",
      "manufacturer": "Realtek Semiconductor",
      "mpn": "RTL8367RB-CG",
-     "source": "ctrlLIBRARY, fab_ETH_SW"
+     "source": "ctrlLIBRARY"
     },
     "footprint": "LQFP-128-1EP_14x14mm_P0.4mm_EP5.5x5.5mm",
     "reference": "U1",
@@ -24676,7 +24676,7 @@
       "license": "GPL-3.0 (drawn by ctrlEDA from the datasheet)",
       "manufacturer": "Realtek Semiconductor",
       "mpn": "RTL8367RB-CG",
-      "source": "ctrlLIBRARY, fab_ETH_SW"
+      "source": "ctrlLIBRARY"
      },
      "footprint": "LQFP-128-1EP_14x14mm_P0.4mm_EP5.5x5.5mm",
      "graphics": [
@@ -24883,7 +24883,7 @@
      "license": "GPL-3.0 (drawn by ctrlEDA from the datasheet)",
      "manufacturer": "Realtek Semiconductor",
      "mpn": "RTL8367RB-CG",
-     "source": "ctrlLIBRARY, fab_ETH_SW"
+     "source": "ctrlLIBRARY"
     },
     "footprint": "LQFP-128-1EP_14x14mm_P0.4mm_EP5.5x5.5mm",
     "reference": "U1",
@@ -24901,7 +24901,7 @@
       "license": "GPL-3.0 (drawn by ctrlEDA from the datasheet)",
       "manufacturer": "Realtek Semiconductor",
       "mpn": "RTL8367RB-CG",
-      "source": "ctrlLIBRARY, fab_ETH_SW"
+      "source": "ctrlLIBRARY"
      },
      "footprint": "LQFP-128-1EP_14x14mm_P0.4mm_EP5.5x5.5mm",
      "graphics": [
@@ -25108,7 +25108,7 @@
      "license": "GPL-3.0 (drawn by ctrlEDA from the datasheet)",
      "manufacturer": "Realtek Semiconductor",
      "mpn": "RTL8367RB-CG",
-     "source": "ctrlLIBRARY, fab_ETH_SW"
+     "source": "ctrlLIBRARY"
     },
     "footprint": "LQFP-128-1EP_14x14mm_P0.4mm_EP5.5x5.5mm",
     "reference": "U1",
@@ -25126,7 +25126,7 @@
       "license": "GPL-3.0 (drawn by ctrlEDA from the datasheet)",
       "manufacturer": "Realtek Semiconductor",
       "mpn": "RTL8367RB-CG",
-      "source": "ctrlLIBRARY, fab_ETH_SW"
+      "source": "ctrlLIBRARY"
      },
      "footprint": "LQFP-128-1EP_14x14mm_P0.4mm_EP5.5x5.5mm",
      "graphics": [
@@ -25357,7 +25357,7 @@
      "license": "GPL-3.0 (drawn by ctrlEDA from the datasheet)",
      "manufacturer": "Realtek Semiconductor",
      "mpn": "RTL8367RB-CG",
-     "source": "ctrlLIBRARY, fab_ETH_SW"
+     "source": "ctrlLIBRARY"
     },
     "footprint": "LQFP-128-1EP_14x14mm_P0.4mm_EP5.5x5.5mm",
     "reference": "U1",
@@ -25375,7 +25375,7 @@
       "license": "GPL-3.0 (drawn by ctrlEDA from the datasheet)",
       "manufacturer": "Realtek Semiconductor",
       "mpn": "RTL8367RB-CG",
-      "source": "ctrlLIBRARY, fab_ETH_SW"
+      "source": "ctrlLIBRARY"
      },
      "footprint": "LQFP-128-1EP_14x14mm_P0.4mm_EP5.5x5.5mm",
      "graphics": [
@@ -25630,7 +25630,7 @@
      "license": "GPL-3.0 (drawn by ctrlEDA from the datasheet)",
      "manufacturer": "Realtek Semiconductor",
      "mpn": "RTL8367RB-CG",
-     "source": "ctrlLIBRARY, fab_ETH_SW"
+     "source": "ctrlLIBRARY"
     },
     "footprint": "LQFP-128-1EP_14x14mm_P0.4mm_EP5.5x5.5mm",
     "reference": "U1",
@@ -25648,7 +25648,7 @@
       "license": "GPL-3.0 (drawn by ctrlEDA from the datasheet)",
       "manufacturer": "Realtek Semiconductor",
       "mpn": "RTL8367RB-CG",
-      "source": "ctrlLIBRARY, fab_ETH_SW"
+      "source": "ctrlLIBRARY"
      },
      "footprint": "LQFP-128-1EP_14x14mm_P0.4mm_EP5.5x5.5mm",
      "graphics": [
@@ -26065,7 +26065,7 @@
      "description": "RJ45 Connector with integrated transformer / common mode choke 1000MB",
      "manufacturer": "Wurth Elektronik",
      "mpn": "7499110124",
-     "source": "ctrlLIBRARY, fab_CON"
+     "source": "ctrlLIBRARY"
     },
     "footprint": "T_Wurth_WE-RJ45LAN_7499110124",
     "reference": "J1",
@@ -26075,7 +26075,7 @@
       "WE": "7499110124",
       "datasheet": "https://www.we-online.com/components/products/datasheet/7499110124.pdf",
       "description": "RJ45 Connector with integrated transformer / common mode choke 1000MB",
-      "source": "ctrlLIBRARY, fab_CON"
+      "source": "ctrlLIBRARY"
      },
      "footprint": "T_Wurth_WE-RJ45LAN_7499110124",
      "graphics": [
@@ -30322,7 +30322,7 @@
      "description": "RJ45 Connector with integrated transformer / common mode choke 1000MB",
      "manufacturer": "Wurth Elektronik",
      "mpn": "7499110124",
-     "source": "ctrlLIBRARY, fab_CON"
+     "source": "ctrlLIBRARY"
     },
     "footprint": "T_Wurth_WE-RJ45LAN_7499110124",
     "reference": "J2",
@@ -30332,7 +30332,7 @@
       "WE": "7499110124",
       "datasheet": "https://www.we-online.com/components/products/datasheet/7499110124.pdf",
       "description": "RJ45 Connector with integrated transformer / common mode choke 1000MB",
-      "source": "ctrlLIBRARY, fab_CON"
+      "source": "ctrlLIBRARY"
      },
      "footprint": "T_Wurth_WE-RJ45LAN_7499110124",
      "graphics": [
@@ -34579,7 +34579,7 @@
      "description": "RJ45 Connector with integrated transformer / common mode choke 1000MB",
      "manufacturer": "Wurth Elektronik",
      "mpn": "7499110124",
-     "source": "ctrlLIBRARY, fab_CON"
+     "source": "ctrlLIBRARY"
     },
     "footprint": "T_Wurth_WE-RJ45LAN_7499110124",
     "reference": "J3",
@@ -34589,7 +34589,7 @@
       "WE": "7499110124",
       "datasheet": "https://www.we-online.com/components/products/datasheet/7499110124.pdf",
       "description": "RJ45 Connector with integrated transformer / common mode choke 1000MB",
-      "source": "ctrlLIBRARY, fab_CON"
+      "source": "ctrlLIBRARY"
      },
      "footprint": "T_Wurth_WE-RJ45LAN_7499110124",
      "graphics": [
@@ -38836,7 +38836,7 @@
      "description": "RJ45 Connector with integrated transformer / common mode choke 1000MB",
      "manufacturer": "Wurth Elektronik",
      "mpn": "7499110124",
-     "source": "ctrlLIBRARY, fab_CON"
+     "source": "ctrlLIBRARY"
     },
     "footprint": "T_Wurth_WE-RJ45LAN_7499110124",
     "reference": "J4",
@@ -38846,7 +38846,7 @@
       "WE": "7499110124",
       "datasheet": "https://www.we-online.com/components/products/datasheet/7499110124.pdf",
       "description": "RJ45 Connector with integrated transformer / common mode choke 1000MB",
-      "source": "ctrlLIBRARY, fab_CON"
+      "source": "ctrlLIBRARY"
      },
      "footprint": "T_Wurth_WE-RJ45LAN_7499110124",
      "graphics": [
@@ -43093,7 +43093,7 @@
      "description": "RJ45 Connector with integrated transformer / common mode choke 1000MB",
      "manufacturer": "Wurth Elektronik",
      "mpn": "7499110124",
-     "source": "ctrlLIBRARY, fab_CON"
+     "source": "ctrlLIBRARY"
     },
     "footprint": "T_Wurth_WE-RJ45LAN_7499110124",
     "reference": "J5",
@@ -43103,7 +43103,7 @@
       "WE": "7499110124",
       "datasheet": "https://www.we-online.com/components/products/datasheet/7499110124.pdf",
       "description": "RJ45 Connector with integrated transformer / common mode choke 1000MB",
-      "source": "ctrlLIBRARY, fab_CON"
+      "source": "ctrlLIBRARY"
      },
      "footprint": "T_Wurth_WE-RJ45LAN_7499110124",
      "graphics": [
@@ -47837,7 +47837,7 @@
      "description": "-40℃~+85℃ 12pF 25MHz Crystal ±10ppm ±20ppm SMD3225-4P Crystals ROHS",
      "keywords": "quartz ceramic resonator oscillator",
      "manufacturer": "YXC Crystal Oscillators ",
-     "source": "ctrlLIBRARY, fab_X",
+     "source": "ctrlLIBRARY",
      "supplier_pn": "C9006 "
     },
     "footprint": "Crystal_SMD_3225-4Pin_3.2x2.5mm",
@@ -47850,7 +47850,7 @@
       "description": "-40℃~+85℃ 12pF 25MHz Crystal ±10ppm ±20ppm SMD3225-4P Crystals ROHS",
       "keywords": "quartz ceramic resonator oscillator",
       "manufacturer": "YXC Crystal Oscillators ",
-      "source": "ctrlLIBRARY, fab_X",
+      "source": "ctrlLIBRARY",
       "supplier_pn": "C9006 "
      },
      "footprint": "Crystal_SMD_3225-4Pin_3.2x2.5mm",
@@ -48355,7 +48355,7 @@
      "keywords": "THT",
      "manufacturer": "Wurth Elektronik",
      "mpn": "61900811121",
-     "source": "ctrlLIBRARY, fab_CON"
+     "source": "ctrlLIBRARY"
     },
     "footprint": "J_Wurth_WR-WTB_61900811121",
     "reference": "J6",
@@ -48378,7 +48378,7 @@
       "description": "2.54 mm Male Locking Header",
       "keywords": "THT",
       "manufacturer": "Wurth Elektronik",
-      "source": "ctrlLIBRARY, fab_CON"
+      "source": "ctrlLIBRARY"
      },
      "footprint": "J_Wurth_WR-WTB_61900811121",
      "graphics": [
@@ -49290,7 +49290,7 @@
      "description": "-40℃~+85℃@(TA) 1 1MHz 2.7V~5.5V 3A 55uA 600mV~5.5V Adjustable Buck Buck Built-In Yes DFN2020-8-EP DC-DC Converters ROHS",
      "manufacturer": "Diodes Incorporated",
      "mpn": "AP3441SHE-7B",
-     "source": "ctrlLIBRARY, fab_U",
+     "source": "ctrlLIBRARY",
      "supplier_pn": "C2070918"
     },
     "footprint": "DFN-8-1EP_2x2mm_P0.5mm_EP1.05x1.75mm",
@@ -49302,7 +49302,7 @@
       "datasheet": "https://www.diodes.com/assets/Datasheets/AP3441-L.pdf",
       "description": "-40℃~+85℃@(TA) 1 1MHz 2.7V~5.5V 3A 55uA 600mV~5.5V Adjustable Buck Buck Built-In Yes DFN2020-8-EP DC-DC Converters ROHS",
       "manufacturer": "Diodes Incorporated ",
-      "source": "ctrlLIBRARY, fab_U",
+      "source": "ctrlLIBRARY",
       "supplier_pn": "C2070918"
      },
      "footprint": "DFN-8-1EP_2x2mm_P0.5mm_EP1.05x1.75mm",
@@ -50064,7 +50064,7 @@
      "description": "2.5A 32mΩ 60Ω@100MHz ±25% 0402 Ferrite Beads ROHS",
      "keywords": "BLM15PX600SN1D",
      "manufacturer": "Murata",
-     "source": "ctrlLIBRARY, fab_L",
+     "source": "ctrlLIBRARY",
      "supplier_pn": "C160976"
     },
     "footprint": "L_0402_1005Metric",
@@ -50077,7 +50077,7 @@
       "description": "2.5A 32mΩ 60Ω@100MHz ±25% 0402 Ferrite Beads ROHS",
       "keywords": "BLM15PX600SN1D",
       "manufacturer": "Murata",
-      "source": "ctrlLIBRARY, fab_L",
+      "source": "ctrlLIBRARY",
       "supplier_pn": "C160976"
      },
      "footprint": "L_0402_1005Metric",
@@ -50172,7 +50172,7 @@
      "description": "2.5A 32mΩ 60Ω@100MHz ±25% 0402 Ferrite Beads ROHS",
      "keywords": "BLM15PX600SN1D",
      "manufacturer": "Murata",
-     "source": "ctrlLIBRARY, fab_L",
+     "source": "ctrlLIBRARY",
      "supplier_pn": "C160976"
     },
     "footprint": "L_0402_1005Metric",
@@ -50185,7 +50185,7 @@
       "description": "2.5A 32mΩ 60Ω@100MHz ±25% 0402 Ferrite Beads ROHS",
       "keywords": "BLM15PX600SN1D",
       "manufacturer": "Murata",
-      "source": "ctrlLIBRARY, fab_L",
+      "source": "ctrlLIBRARY",
       "supplier_pn": "C160976"
      },
      "footprint": "L_0402_1005Metric",
@@ -50280,7 +50280,7 @@
      "description": "2.5A 32mΩ 60Ω@100MHz ±25% 0402 Ferrite Beads ROHS",
      "keywords": "BLM15PX600SN1D",
      "manufacturer": "Murata",
-     "source": "ctrlLIBRARY, fab_L",
+     "source": "ctrlLIBRARY",
      "supplier_pn": "C160976"
     },
     "footprint": "L_0402_1005Metric",
@@ -50293,7 +50293,7 @@
       "description": "2.5A 32mΩ 60Ω@100MHz ±25% 0402 Ferrite Beads ROHS",
       "keywords": "BLM15PX600SN1D",
       "manufacturer": "Murata",
-      "source": "ctrlLIBRARY, fab_L",
+      "source": "ctrlLIBRARY",
       "supplier_pn": "C160976"
      },
      "footprint": "L_0402_1005Metric",

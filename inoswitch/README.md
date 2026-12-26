@@ -11,7 +11,7 @@ connects through J6.
 
 It is drawn by `tools/realtek/rtl8367_switch_example.py` of the ctrlEDA repository through the MCP server of ctrlEDA:
 
-    python3 tools/realtek/rtl8367_switch_example.py build/qt/cli/ctrleda-cli
+    python3 tools/rtl8367_switch_example.py <ctrleda-cli> <checkout of ctrlEDA_library>
 
 ## Circuit (after the RTL8367RB datasheet, tables 3, 8, 11, 37, 43, 50)
 

@@ -5,7 +5,7 @@
 `zx-spectrum-issue-2.ctrlboard` is the board of the Sinclair ZX Spectrum 48K, "ISSUE TWO": 213.9 x 130.5 mm, 206 footprints in
 their original places, the silkscreen with the logo and the contacts of the bus. V. Messina redrew it in KiCad
 ([efa/ZXSpectrumDocs](https://github.com/efa/ZXSpectrumDocs), commit 51f32f3); the script
-[tools/zx/issue2_example.py](https://github.com/ctrlEDA/ctrlEDA/blob/main/tools/zx/issue2_example.py) brings it over to ctrlEDA.
+[tools/zx/issue2_example.py](../tools/zx/issue2_example.py) brings it over to ctrlEDA.
 
 ![ZX Spectrum Issue Two](zx-spectrum-issue-2.jpg)
 
@@ -28,7 +28,7 @@ the original 48K case with the rubber keyboard: a real Z80 processor, 512 KB of 
 EPM1270 CPLD (modes Spectrum 48, 128, +3e and Pentagon), a microSD card, PAL and RGB video, the connector of the original bus.
 
 `sizif-512.ctrlboard` is revision E1 (commit 799039d, 29 November 2026), brought over from KiCad 6 by
-[tools/zx/sizif_example.py](https://github.com/ctrlEDA/ctrlEDA/blob/main/tools/zx/sizif_example.py).
+[tools/zx/sizif_example.py](../tools/zx/sizif_example.py).
 
 ![Sizif-512](sizif-512.jpg)
 
