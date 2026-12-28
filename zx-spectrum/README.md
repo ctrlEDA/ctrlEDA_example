@@ -37,9 +37,11 @@ EPM1270 CPLD (modes Spectrum 48, 128, +3e and Pentagon), a microSD card, PAL and
 - **3D models:** 159 parts have original models of KiCad 10. Without one are holes, logos and test points, and parts with no
   model in KiCad or in the project: TO-92S transistors, jack, mini-DIN and RCA connectors, the card holder J16, the trimmers
   RV1 and C43, the coil L1.
-- **The rule check** reports 7 errors and 6 warnings that the original design has already: narrow rings on the pads of U1
-  (0.087 mm), overlapping holes of connectors in the same place (J9 with J10, J16 with the mounting hole H4) and parts standing
-  close together. What the author marked as checked in KiCad is marked here too. Pin 2 and the heat sink of the regulator U2
+- **The rule check** reports 15 errors that the original design has already: pads joined to a pour by one spoke (7), narrow
+  rings on the pads of U1 (0.087 mm, 5), overlapping holes of connectors in the same place (J9 with J10, J16 with the mounting
+  hole H4) and the jumper JP6, bridged by copper. Of the 352 warnings 333 are tracks closer to the mask opening of a pad than
+  the mask covers. The board was brought over anew on 28 December 2026. What the author marked as checked in KiCad is marked
+  here too. Pin 2 and the heat sink of the regulator U2
   are joined by the part itself.
 - **The firmware** (CPLD, ROM) is in the original project, not here.
 
