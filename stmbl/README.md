@@ -20,4 +20,5 @@ Check of the transfer: all pins of the parts of the schematic (4.0: 1173, 5.0: 1
 
 STMBL is under GNU GPL v3 ([LICENSE-GPL-3.0.txt](LICENSE-GPL-3.0.txt)), and so is the jstjst fork. The files here are the same
 designs, only converted to the format of ctrlEDA (13 December 2026). On 16 December 2026 the keepout areas were completed with
-what the KiCad source file really forbids (some let tracks through).
+what the KiCad source file really forbids (some let tracks through). On 28 December 2026 both boards were brought over anew;
+the four shorts the rule check reports are the solder jumpers bridged by copper in the original, JP2, JP3, JP5 and JP6.

@@ -27,6 +27,10 @@ OpenESC-30x30: 546, VESC: 374, OpenFC-Lite: 414, HADES: 543 pins on the same net
 the board in the original projects already (VESC 3 pins, OpenFC-Lite 2, in HADES the connectors FCC1, NAVC1, SWD1, SWD2…);
 the cache library of HADES has no symbol TMP100, so that sensor is missing in the schematic.
 
+On 28 December 2026 the five were brought over anew: on the OpenESC boards 24 pads each, whose copper stands beside its hole,
+had been up to 0.6 mm off, and pours, courtyards and texts now come as KiCad has them. What the rule check still reports is so
+in the original projects, such as the texts in copper beside OpenFC-Lite and the drills of VESC smaller than its rules.
+
 ![OpenESC-20x20](openesc-20x20.jpg)
 ![OpenESC-30x30](openesc-30x30.jpg)
 ![VESC 4.12](vesc-4.12.jpg)
